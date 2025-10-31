@@ -372,7 +372,10 @@ public:
   }
 
   void flush_tlb();
+  void flush_itlb_paddr(reg_t paddr);
+  void flush_stlb_paddr(reg_t paddr);
   void flush_icache();
+  void flush_icache_vpn(reg_t vpn);
 
   void register_memtracer(memtracer_t*);
 
